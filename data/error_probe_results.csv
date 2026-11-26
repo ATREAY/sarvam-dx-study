@@ -1,0 +1,4 @@
+probe,hypothesis,status,error_code,message,first_visible_line,latency_s
+1 env var not set (official snippet line),H4: does the beginner see a helpful message or a bare KeyError?,KeyError,,'SARVAM_API_KEY',KeyError: 'SARVAM_API_KEY',0.0
+2 invalid key,H4: is 403 explained with a recovery step?,403,invalid_api_key_error,Invalid or missing authentication credentials,"ForbiddenError: headers: {'date': 'Thu, 26 Nov 2026 17:11:53 GMT', 'content-type': 'application/json', 'content-length': '161', 'connect",0.42
+3 key with stray whitespace/quotes (copy-paste slip),H2/H4: common copy-paste mistake; does the error hint at it?,LocalProtocolError,,"Illegal header value b' ""fake-key-with-quotes"" '","LocalProtocolError: Illegal header value b' ""fake-key-with-quotes"" '",0.09

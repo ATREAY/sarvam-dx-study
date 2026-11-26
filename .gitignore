@@ -1,0 +1,10 @@
+.venv/
+.env
+__pycache__/
+data/screenshots/*key*
+# personal application material - not part of the public study
+resume/
+case-study/05_resume_entry.md
+# raw session recordings / screenshots: review for keys before adding
+data/screenshots/
+*.mp4
